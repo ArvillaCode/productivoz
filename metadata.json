@@ -1,0 +1,6 @@
+{
+  "name": "ProductiVoz: Asistente de Dictado Inteligente",
+  "description": "Transforma dictados por voz en textos profesionales, facturas claras y correos pulidos usando IA.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

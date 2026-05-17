@@ -1,0 +1,17 @@
+{
+  "name": "ProductiVoz: Asistente de Dictado Inteligente",
+  "short_name": "ProductiVoz",
+  "description": "Transforma dictados por voz en textos profesionales, facturas claras y correos pulidos usando IA.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F8F9FA",
+  "theme_color": "#F97316",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
